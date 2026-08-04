@@ -5,6 +5,6 @@ def mul_add(*args):
     total = 0
     
     for num in args:
-        total += num
+        total -= num
         
     return total
